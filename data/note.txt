@@ -1,0 +1,3 @@
+RAG means Retrieval-Augmented Generation.
+An AI Agent can use tools to complete tasks.
+Tools can include calculators, file readers, search engines, and APIs.
